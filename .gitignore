@@ -1,0 +1,8 @@
+/node_modules
+/web/.next
+/web/node_modules
+/scripts/node_modules
+/target
+**/*.log
+.env
+.DS_Store
